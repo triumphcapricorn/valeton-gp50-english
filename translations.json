@@ -1,0 +1,591 @@
+{
+ "_note": "No Valeton text is stored here. Keys are SHA-1 fingerprints (first 10 hex) of the Chinese UI strings; \"en\" refers to the position of Valeton's own English string inside the user's firmware (checked by en_hash). \"text\" and \"community\" values are short forms written by this project / kosmo-sys/valeton-english-patch (GPL-3.0).",
+ "entries": {
+  "93659150d0": {
+   "en": 0,
+   "en_hash": "649df08a44"
+  },
+  "d6061cd782": {
+   "en": 1,
+   "en_hash": "78f3842f02"
+  },
+  "4124b38763": {
+   "en": 2,
+   "en_hash": "2568757b95"
+  },
+  "c68f97100e": {
+   "en": 3,
+   "en_hash": "7f05315ebe"
+  },
+  "f526c89937": {
+   "text": "OK"
+  },
+  "4d0b4688c7": {
+   "en": 4,
+   "en_hash": "77dfd2135f"
+  },
+  "c96ae77840": {
+   "text": "Lift the pedal FULLY."
+  },
+  "5d3c26c5cb": {
+   "text": "Press the pedal FULLY."
+  },
+  "382f706115": {
+   "en": 7,
+   "en_hash": "ecaab29110"
+  },
+  "bead87fc53": {
+   "en": 8,
+   "en_hash": "7810d34e7c"
+  },
+  "421d364633": {
+   "en": 9,
+   "en_hash": "4ca211167c"
+  },
+  "3ce086b283": {
+   "en": 10,
+   "en_hash": "b8ff028929"
+  },
+  "749d765242": {
+   "en": 11,
+   "en_hash": "9dd38294a0"
+  },
+  "c3d641f190": {
+   "en": 12,
+   "en_hash": "7eb0cee888"
+  },
+  "88c34452cc": {
+   "text": "Pos..."
+  },
+  "01821997b7": {
+   "en": 14,
+   "en_hash": "a95e85aed5"
+  },
+  "012c6de2cf": {
+   "en": 15,
+   "en_hash": "f648cb9306"
+  },
+  "d7960aa74f": {
+   "en": 16,
+   "en_hash": "7858ac3ff6"
+  },
+  "256783b7d4": {
+   "text": "On"
+  },
+  "6c14bd7f6f": {
+   "text": "Off"
+  },
+  "b4217093bc": {
+   "text": "On"
+  },
+  "e4e46c7235": {
+   "en": 17,
+   "en_hash": "3deb745651"
+  },
+  "bf52c7c6b5": {
+   "text": "Drum VOL"
+  },
+  "c08738a641": {
+   "text": "Drum BPM"
+  },
+  "e88ab5ba61": {
+   "en": 18,
+   "en_hash": "905f63092f"
+  },
+  "05651554cc": {
+   "en": 19,
+   "en_hash": "32bad1d2ca"
+  },
+  "e22d0a674c": {
+   "en": 20,
+   "en_hash": "b6ea43bc7a"
+  },
+  "5937026d6b": {
+   "en": 21,
+   "en_hash": "013e81abca"
+  },
+  "026b22b83e": {
+   "en": 22,
+   "en_hash": "3159fe421b"
+  },
+  "5dceaa04ea": {
+   "en": 23,
+   "en_hash": "9b98e1a000"
+  },
+  "5f7e5d5768": {
+   "en": 24,
+   "en_hash": "298c390561"
+  },
+  "5ef0c14bc9": {
+   "en": 25,
+   "en_hash": "f1cb29dbb1"
+  },
+  "130448bce6": {
+   "en": 26,
+   "en_hash": "9e253470c8"
+  },
+  "4d020b4d00": {
+   "en": 27,
+   "en_hash": "68bccd7e41"
+  },
+  "e7a388d12d": {
+   "text": "Press PARA to Go"
+  },
+  "a0fbafc6c1": {
+   "en": 29,
+   "en_hash": "adeca68761"
+  },
+  "ec9db667d5": {
+   "text": "FW Version:"
+  },
+  "446fc1c613": {
+   "text": "\nAll Rights Reserved"
+  },
+  "c3d367e416": {
+   "en": 32,
+   "en_hash": "e986e5dd9d"
+  },
+  "0eaead9f93": {
+   "en": 33,
+   "en_hash": "5e7b827f4d"
+  },
+  "923caeb32b": {
+   "en": 34,
+   "en_hash": "cc3edb5250"
+  },
+  "d87e1fb185": {
+   "en": 35,
+   "en_hash": "6a008cd8b3"
+  },
+  "4d435c88ef": {
+   "en": 36,
+   "en_hash": "a2a4a76ae2"
+  },
+  "046813f899": {
+   "en": 37,
+   "en_hash": "3c477fda4b"
+  },
+  "1924c568b4": {
+   "en": 38,
+   "en_hash": "574ff9b0c4"
+  },
+  "d08da71c65": {
+   "en": 39,
+   "en_hash": "f640487b18"
+  },
+  "b9c9edf399": {
+   "en": 40,
+   "en_hash": "6436c23a14"
+  },
+  "e2d69e9008": {
+   "en": 41,
+   "en_hash": "7548ab52c3"
+  },
+  "bed172efc9": {
+   "en": 42,
+   "en_hash": "6b21fb791a"
+  },
+  "376a732f56": {
+   "en": 43,
+   "en_hash": "86d339bb0b"
+  },
+  "c2beb14387": {
+   "en": 44,
+   "en_hash": "00bc8f7763"
+  },
+  "1102c9d0f7": {
+   "en": 45,
+   "en_hash": "1c82b4947f"
+  },
+  "3bcdebd907": {
+   "en": 46,
+   "en_hash": "84b6e948f3"
+  },
+  "57b7cda3ba": {
+   "en": 47,
+   "en_hash": "853bae97c0"
+  },
+  "da1ce4d475": {
+   "en": 48,
+   "en_hash": "777c504092"
+  },
+  "d6f687e69e": {
+   "en": 49,
+   "en_hash": "ef2ccd41fa"
+  },
+  "7a14d3f4bb": {
+   "en": 50,
+   "en_hash": "a7b93d2128"
+  },
+  "1a857d49e0": {
+   "en": 51,
+   "en_hash": "e065655497"
+  },
+  "bfafa254f4": {
+   "text": "Ext Type"
+  },
+  "1195917045": {
+   "en": 52,
+   "en_hash": "31c442fb91"
+  },
+  "eae525b88f": {
+   "en": 53,
+   "en_hash": "5d61d03508"
+  },
+  "1326ccc12a": {
+   "en": 54,
+   "en_hash": "60f16683d9"
+  },
+  "53e3ef7e8f": {
+   "en": 55,
+   "en_hash": "e1a2b65df8"
+  },
+  "c59b858ce6": {
+   "en": 56,
+   "en_hash": "9d4940bd61"
+  },
+  "9d73ce713c": {
+   "en": 57,
+   "en_hash": "c65d43ab57"
+  },
+  "903255efeb": {
+   "en": 58,
+   "en_hash": "023a068760"
+  },
+  "517859423b": {
+   "en": 59,
+   "en_hash": "3b41dea43e"
+  },
+  "82e0a22f6c": {
+   "text": "Clock\nSrc"
+  },
+  "c1cb9d90fe": {
+   "en": 61,
+   "en_hash": "d2aec0f551"
+  },
+  "9f50359229": {
+   "en": 62,
+   "en_hash": "72fe473ea0"
+  },
+  "e2acdc872a": {
+   "en": 63,
+   "en_hash": "ed1272a509"
+  },
+  "037672f1cc": {
+   "en": 64,
+   "en_hash": "659e4aab01"
+  },
+  "4bb2fb0c2b": {
+   "en": 65,
+   "en_hash": "9429cfe23a"
+  },
+  "466f296f65": {
+   "en": 66,
+   "en_hash": "190aa84247"
+  },
+  "198fca5223": {
+   "en": 67,
+   "en_hash": "d86d58d157"
+  },
+  "93c4b2f7b0": {
+   "en": 68,
+   "en_hash": "830bf70f56"
+  },
+  "5c225ccdbf": {
+   "en": 69,
+   "en_hash": "d3d45f1a18"
+  },
+  "1bca5761a5": {
+   "text": "Pedal"
+  },
+  "835c3ad2f4": {
+   "en": 70,
+   "en_hash": "7c5bf628d9"
+  },
+  "6f05c3acf7": {
+   "en": 71,
+   "en_hash": "2d55228068"
+  },
+  "72077749f7": {
+   "text": "N/A"
+  },
+  "c2418779e6": {
+   "en": 72,
+   "en_hash": "ab7cda73d7",
+   "text": "PATCH+"
+  },
+  "e6a243ea45": {
+   "en": 73,
+   "en_hash": "6a53733b15",
+   "text": "PATCH-"
+  },
+  "9161cdfd34": {
+   "en": 74,
+   "en_hash": "fb7bc71b84"
+  },
+  "c4c82cd78e": {
+   "en": 75,
+   "en_hash": "629577e8a0"
+  },
+  "4ee33e5330": {
+   "en": 76,
+   "en_hash": "7c3e649aa9"
+  },
+  "cf29ba1e05": {
+   "en": 77,
+   "en_hash": "d3c8cde514"
+  },
+  "248f853ea0": {
+   "en": 78,
+   "en_hash": "611683ac4d"
+  },
+  "9128e317b8": {
+   "en": 79,
+   "en_hash": "a91bcce893"
+  },
+  "a4a06e0862": {
+   "en": 80,
+   "en_hash": "9d9affaedb"
+  },
+  "d162da4eaf": {
+   "text": "Intern"
+  },
+  "e04d679dbb": {
+   "text": "TRS"
+  },
+  "aa309b5ce0": {
+   "text": "USB"
+  },
+  "2ffba3c5d3": {
+   "text": "Extern"
+  },
+  "fec1695993": {
+   "en": 86,
+   "en_hash": "76fcbaff51"
+  },
+  "46cf571810": {
+   "en": 87,
+   "en_hash": "1ce6112dd0"
+  },
+  "f04090805c": {
+   "en": 88,
+   "en_hash": "bce0641417"
+  },
+  "ab0501d882": {
+   "en": 89,
+   "en_hash": "ba2b5a5fc8"
+  },
+  "699ade1654": {
+   "en": 90,
+   "en_hash": "c1f3b71fdf"
+  },
+  "65fe35c45e": {
+   "en": 91,
+   "en_hash": "c2f9b7b489"
+  },
+  "8fd2dc95f6": {
+   "text": "PARA: Search"
+  },
+  "69ebb723d0": {
+   "text": "PARA: Connect"
+  },
+  "3c19f26d46": {
+   "text": "PARA: Disconnect"
+  },
+  "6afd1f4b5b": {
+   "text": "No device found"
+  },
+  "c83ad12921": {
+   "text": "Global settings"
+  },
+  "3aa6d816c2": {
+   "en": 98,
+   "en_hash": "bd6ad3b791"
+  },
+  "e0f64d5320": {
+   "en": 99,
+   "en_hash": "7095715a8b"
+  },
+  "8d7a07cb38": {
+   "en": 100,
+   "en_hash": "98f5493c14"
+  },
+  "0ca0eeda05": {
+   "en": 101,
+   "en_hash": "c53c32a30c"
+  },
+  "5fad4dc349": {
+   "en": 102,
+   "en_hash": "e584a88e45"
+  },
+  "9e9dd7b5fa": {
+   "text": "Are you sure?"
+  },
+  "b399c2f76b": {
+   "text": "Resetting... DO NOT SHUTDOWN!"
+  },
+  "ca199fa910": {
+   "text": "Fact. reset OK"
+  },
+  "fadf24dbc5": {
+   "text": "Save"
+  },
+  "2618f37326": {
+   "en": 106,
+   "en_hash": "ee14050617"
+  },
+  "f825080c0b": {
+   "en": 107,
+   "en_hash": "2239943c8d"
+  },
+  "3755f56f2f": {
+   "en": 108,
+   "en_hash": "f6fdbe48dc"
+  },
+  "e19d7c49fe": {
+   "en": 109,
+   "en_hash": "552239d111"
+  },
+  "151ddd4f1f": {
+   "en": 110,
+   "en_hash": "31d2aa3280"
+  },
+  "f3cf12b30e": {
+   "en": 111,
+   "en_hash": "ccbfd53b0f"
+  },
+  "935b1a3731": {
+   "text": "Signal Chain"
+  },
+  "2d8cd29785": {
+   "text": "#EE3043 This module cannot be moved.# Press PARA to exit."
+  },
+  "da261f75f6": {
+   "text": "PARA:Rotate moves mod.\nPress confirms."
+  },
+  "ed0eea8f20": {
+   "en": 50,
+   "en_hash": "a7b93d2128"
+  },
+  "afdbd1ddec": {
+   "text": "Mute"
+  },
+  "70a3f26b1b": {
+   "en": 115,
+   "en_hash": "497852e257"
+  },
+  "5548b2d818": {
+   "en": 116,
+   "en_hash": "a6c2d09a48"
+  }
+ },
+ "community": {
+  "93659150d0": "English",
+  "d6061cd782": "Master",
+  "4124b38763": "BPM",
+  "c68f97100e": "P-VOL",
+  "f526c89937": "OK!",
+  "4d0b4688c7": "Cancel",
+  "c96ae77840": "Lift the pedal FULLY.",
+  "5d3c26c5cb": "Press the pedal FULLY.",
+  "382f706115": "Complete!",
+  "bead87fc53": "Failed!",
+  "421d364633": "Please set EXP/FS and try again.",
+  "3ce086b283": "Module",
+  "749d765242": "Para",
+  "c3d641f190": "Min",
+  "88c34452cc": "Pos...",
+  "01821997b7": "Max",
+  "012c6de2cf": "Pre",
+  "d7960aa74f": "Post",
+  "256783b7d4": "On",
+  "6c14bd7f6f": "Off",
+  "b4217093bc": "On",
+  "e4e46c7235": "Type",
+  "bf52c7c6b5": "Drum VOL",
+  "c08738a641": "Drum BPM",
+  "e88ab5ba61": "Sync",
+  "05651554cc": "Drum",
+  "e22d0a674c": "Rec VOL",
+  "5937026d6b": "Play VOL",
+  "026b22b83e": "Empty",
+  "5dceaa04ea": "Recording",
+  "5f7e5d5768": "Playing",
+  "5ef0c14bc9": "Overdub",
+  "130448bce6": "Stop",
+  "4d020b4d00": "Press PARA to Enter",
+  "e7a388d12d": "Press PARA to Go",
+  "a0fbafc6c1": "Press PARA to Try Again",
+  "ec9db667d5": "KosmosysMod:\n",
+  "446fc1c613": "\nAll Rights Reserved",
+  "c3d367e416": "GLOBAL SETTINGS",
+  "0eaead9f93": "Input/Output",
+  "923caeb32b": "USB Audio",
+  "d87e1fb185": "EXP Calibrate",
+  "4d435c88ef": "Footswitch",
+  "046813f899": "EXP/FS",
+  "1924c568b4": "Display",
+  "d08da71c65": "Auto CAB Match",
+  "b9c9edf399": "Factory Reset",
+  "bed172efc9": "About",
+  "376a732f56": "Input Level",
+  "c2beb14387": "No CAB Mode",
+  "1102c9d0f7": "REC Level",
+  "3bcdebd907": "BT REC",
+  "57b7cda3ba": "Monitor Level",
+  "da1ce4d475": "REC Mode(L)",
+  "d6f687e69e": "REC Mode(R)",
+  "7a14d3f4bb": "Mode",
+  "1a857d49e0": "Bypass Mode",
+  "bfafa254f4": "Ext Type",
+  "1195917045": "FS3 Tap",
+  "eae525b88f": "FS4 Tap",
+  "1326ccc12a": "Display Time",
+  "53e3ef7e8f": "Brightness",
+  "c59b858ce6": "MIDI In Source",
+  "9d73ce713c": "Input Ch(TRS)",
+  "903255efeb": "Input Ch(USB)",
+  "037672f1cc": "Dry",
+  "4bb2fb0c2b": "Wet",
+  "466f296f65": "Patch",
+  "198fca5223": "Stomp",
+  "93c4b2f7b0": "Analog",
+  "5c225ccdbf": "DSP",
+  "1bca5761a5": "Pedal",
+  "835c3ad2f4": "Sigl FS",
+  "6f05c3acf7": "Dual FS",
+  "72077749f7": "Non",
+  "7bcb218f0f": "PATCH+",
+  "ecb7926779": "PATCH-",
+  "9161cdfd34": "TAP",
+  "c4c82cd78e": "TUNER",
+  "4ee33e5330": "LOOPER",
+  "cf29ba1e05": "DRUM+",
+  "248f853ea0": "DRUM-",
+  "9128e317b8": "Always",
+  "a4a06e0862": "MIX",
+  "c83ad12921": "Factory Reset",
+  "3aa6d816c2": "Factory patches",
+  "e0f64d5320": "Reset all data",
+  "8d7a07cb38": "This will erase Global settings data.",
+  "0ca0eeda05": "This will erase Factory patches data.",
+  "5fad4dc349": "This will erase all user data.",
+  "9e9dd7b5fa": "Are you sure?",
+  "b399c2f76b": "Resetting... DO NOT SHUTDOWN!",
+  "ca199fa910": "Fact. reset OK",
+  "fadf24dbc5": "Save",
+  "2618f37326": "Char",
+  "f825080c0b": "Cursor",
+  "3755f56f2f": "Delete",
+  "e19d7c49fe": "ON/OFF",
+  "151ddd4f1f": "EFFECT",
+  "f3cf12b30e": "FootSw",
+  "935b1a3731": "CFG SignalChain",
+  "2d8cd29785": "#EE3043 This module cannot be moved.# Press PARA to exit.",
+  "da261f75f6": "PARA:Rotate moves mod.\nPress confirms.",
+  "ed0eea8f20": "Mode",
+  "afdbd1ddec": "mute",
+  "70a3f26b1b": "Bypass",
+  "5548b2d818": "Ref Freq"
+ }
+}

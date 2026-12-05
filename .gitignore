@@ -1,0 +1,4 @@
+*.bin
+*.plan
+*-translations.txt
+__pycache__/
